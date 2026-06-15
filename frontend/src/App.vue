@@ -12,6 +12,13 @@ onMounted(() => {
     zoom: 1, // starting zoom
     maplibreLogo: true
   });
+
+  map.on('load', () => {
+    map.addSource('countries', {
+      type: 'geojson',
+      data: '/countries.json'
+    })
+  })
 })
 
 </script>
