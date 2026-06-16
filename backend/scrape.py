@@ -36,7 +36,6 @@ HEADERS = {
     )
 }
 
-
 def main():
     # Al Jazeera English homepage
     url = "https://www.aljazeera.com/"

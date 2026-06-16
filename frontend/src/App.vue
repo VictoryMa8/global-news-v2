@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { onMounted } from 'vue'
-import TestButton from './TestButton.vue'
+import { onMounted } from 'vue';
+import TestButton from './TestButton.vue';
 import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
@@ -10,17 +10,16 @@ onMounted(() => {
     style: 'https://demotiles.maplibre.org/style.json', // style URL
     center: [0, 0], // starting position [lng, lat]
     zoom: 1, // starting zoom
-    maplibreLogo: true
+    maplibreLogo: true,
   });
 
   map.on('load', () => {
     map.addSource('countries', {
       type: 'geojson',
-      data: '/countries.json'
-    })
-  })
-})
-
+      data: '/countries.json',
+    });
+  });
+});
 </script>
 
 <template>
